@@ -11,8 +11,8 @@ mathjax: false
 &nbsp;
 
 Recently, the AER retraction and scandal involving Michela Giorcelli
-(see [here](https://retractionwatch.com/2026/12/04/journals-investigation-into-paper-finds-modern-text-in-images-produced-in-mid-20th-century/)
-and [here](https://retractionwatch.com/2026/12/09/michela-giorcelli-ucla-economist-american-economic-review-journal-political-economy-retraction/))
+(see <u>[here](https://retractionwatch.com/2026/12/04/journals-investigation-into-paper-finds-modern-text-in-images-produced-in-mid-20th-century/)</u>
+and <u>[here](https://retractionwatch.com/2026/12/09/michela-giorcelli-ucla-economist-american-economic-review-journal-political-economy-retraction/))</u>
 got me thinking about my own dissertation. Now, make no mistake, unlike Giorcelli, I put blood, sweat and tears into
 producing something real (as opposed to fairy dust). That being said, the possibility that my nearly 200 page document would not
 contain any mistakes due to plain human error would be highly unlikely. 
