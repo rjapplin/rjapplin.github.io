@@ -45,6 +45,7 @@ Always trying to make choices to assure that $$ u'(C_t) = (1+r)\beta E_t[u'(C_{t
 
 - *Ph.D. in Economics from the University of Kentucky in December 2025*
     - Dissertation: Applin, R. Jacob (2025). *Applied Essays in Industrial Organization: Pricing in Short-Term Rental Markets and Policy Implications in Tobacco Consumption*.  Theses and Dissertations--Economics. 71. [**https://uknowledge.uky.edu/economics_etds/71**](https://uknowledge.uky.edu/economics_etds/71).
+    - Errata and Clarifications: [**https://github.com/rjapplin/rjapplin_dissertation/blob/main/errata/errata_and_clarifications.md**](https://github.com/rjapplin/rjapplin_dissertation/blob/main/errata/errata_and_clarifications.md)
     - GitHub: [**rjapplin_dissertation**](https://github.com/rjapplin/rjapplin_dissertation)
 
 - *M.S. in Economics from the University of Kentucky in December 2020*
